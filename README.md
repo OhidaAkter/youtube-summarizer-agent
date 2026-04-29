@@ -18,7 +18,7 @@ _______________________________________________
 
 _________________________________________________
 
-⚙️ How It Works
+## ⚙️ How It Works
 
 Paste YouTube URL
       ↓
@@ -36,7 +36,7 @@ Final Structured Summary
 
 _______________________________________________
 
-🚀 Getting Started
+## 🚀 Getting Started
 
 ```bash
 # 1. Clone the repo
@@ -57,7 +57,7 @@ streamlit run app.py
 
 _______________________________________________
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 Technology ---> Purpose 
 
 Streamlit --->  Web UI 
@@ -68,7 +68,7 @@ yt-dlp ---> Video info & thumbnail
 
 _______________________________________________
 
-📄 requirements.txt
+## 📄 requirements.txt
 
 • streamlit
 • groq
@@ -80,11 +80,11 @@ _______________________________________________
 
 _________________________________________________
 
-⚠️ Challenges & Technical Troubleshooting
+## ⚠️ Challenges & Technical Troubleshooting
 
 Building this project came with several real-world technical obstacles -------------
 
-🔴 Challenge 1: Transcript Retrieval Failure
+### 🔴 Challenge 1: Transcript Retrieval Failure
 
 The most frequent obstacle during development was this error:
 
@@ -96,38 +96,38 @@ This error (`TranscriptNotFoundError`) occurred because the standard API call fa
 
 🚩 The Problems ------------------->
 
-➡️ Source Issue: The code only searched for manual captions, ignoring auto-generated ones.
-➡️ Language Barrier: It was hardcoded for English, failing on Bengali or regional videos.
-➡️ Restrictions: Some videos had captions disabled, causing the app to crash.
+- ➡️ Source Issue: The code only searched for manual captions, ignoring auto-generated ones.
+- ➡️ Language Barrier: It was hardcoded for English, failing on Bengali or regional videos.
+- ➡️ Restrictions: Some videos had captions disabled, causing the app to crash.
 
 ✅ Engineered Solution ------------>
 
 Refactored the transcript-fetching logic to be resilient and intelligent:
 
-➡️ Smart Search: Used list_transcripts to scan all available tracks (Manual + Auto).
-➡️ Auto-Fallback: If no manual captions exist, the app automatically switches to auto-generated ones.
-➡️ Global Support: Removed language limits; it now works with any language YouTube supports.
-➡️ Error Handling: Added try-except blocks to ensure the app stays stable and gives clear feedback.
+- ➡️ Smart Search: Used list_transcripts to scan all available tracks (Manual + Auto).
+- ➡️ Auto-Fallback: If no manual captions exist, the app automatically switches to auto-generated ones.
+- ➡️ Global Support: Removed language limits; it now works with any language YouTube supports.
+- ➡️ Error Handling: Added try-except blocks to ensure the app stays stable and gives clear feedback.
 
 
 
-🔴 Challenge 2: Gemini API Quota Exceeded
+### 🔴 Challenge 2: Gemini API Quota Exceeded
 
 > **Error:** `429 RESOURCE_EXHAUSTED — Quota exceeded`
 
 🚩 The Problems ------------------->
-➡️ Deprecated Model: `gemini-1.5-flash` was no longer available on the free tier.
-➡️ Strict Limits: Gemini free tier quota ran out quickly during testing.
-➡️ Unreliable: Quota resets were inconsistent making development frustrating.
+- ➡️ Deprecated Model: `gemini-1.5-flash` was no longer available on the free tier.
+- ➡️ Strict Limits: Gemini free tier quota ran out quickly during testing.
+- ➡️ Unreliable: Quota resets were inconsistent making development frustrating.
 
 ✅ Engineered Solution ------------>
-➡️ Switched to Groq API with LLaMA 3.3 70B — completely free with 14,400 requests/day.
-➡️ Faster inference — Groq's hardware acceleration is significantly faster than Gemini.
-➡️ More reliable — no unexpected quota cuts during development.
+- ➡️ Switched to Groq API with LLaMA 3.3 70B — completely free with 14,400 requests/day.
+- ➡️ Faster inference — Groq's hardware acceleration is significantly faster than Gemini.
+- ➡️ More reliable — no unexpected quota cuts during development.
 
 
 
-🔴 Challenge 3: YouTubeTranscriptApi Breaking Change
+### 🔴 Challenge 3: YouTubeTranscriptApi Breaking Change
 
 > **Error:** `type object 'YouTubeTranscriptApi' has no attribute 'get_transcript'`
 
@@ -147,6 +147,6 @@ Screenshot_2.png
 __________________________________________________________
 
 ## 👤 Author
-**Your Name** — [GitHub](https://github.com/yourusername) • [LinkedIn](https://linkedin.com/in/yourprofile)
+**OA** 
 
 ⭐ **Star this repo if you found it helpful!** ⭐
