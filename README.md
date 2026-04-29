@@ -71,14 +71,15 @@ _______________________________________________
 _______________________________________________
 
 ## 📄 requirements.txt
-
-• streamlit
-• groq
-• youtube-transcript-api
-• langchain
-• langchain-text-splitters
-• langchain-core
-• yt-dlp
+```
+streamlit
+groq
+youtube-transcript-api
+langchain
+langchain-text-splitters
+langchain-core
+yt-dlp
+```
 
 _________________________________________________
 
