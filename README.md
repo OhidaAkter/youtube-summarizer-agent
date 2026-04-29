@@ -144,11 +144,6 @@ Refactored the transcript-fetching logic to be resilient and intelligent:
 
 __________________________________________________________
 
-📸 Screenshot
-Screenshot_1.png
-Screenshot_2.png
-__________________________________________________________
-
 ## 👤 Author
 **OA** 
 
