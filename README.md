@@ -9,17 +9,17 @@ Built with **Python • LangChain • Groq (LLaMA 3.3 70B) • Streamlit**
 _______________________________________________
 
 ✨ Features
-🌍 Supports **any language** video — Bengali, English, Hindi, Arabic, Spanish and more
-🖼️ Shows **video details** — thumbnail, title, channel, duration, views
-✂️ **Smart chunking** with LangChain to handle long videos
-🔄 **Recursive summarization** to preserve context
-📋 Structured output — Overview, Key Takeaways, Action Points, Conclusion
-📋 **Copy** button for the summary
+- 🌍 Supports **any language** video — Bengali, English, Hindi, Arabic, Spanish and more
+- 🖼️ Shows **video details** — thumbnail, title, channel, duration, views
+- ✂️ **Smart chunking** with LangChain to handle long videos
+- 🔄 **Recursive summarization** to preserve context
+- 📋 Structured output — Overview, Key Takeaways, Action Points, Conclusion
+- 📋 **Copy** button for the summary
 
 _________________________________________________
 
 ## ⚙️ How It Works
-
+```
 Paste YouTube URL
       ↓
 Fetch Video Info (yt-dlp)
@@ -33,6 +33,7 @@ Split into Chunks (LangChain)
 Summarize Each Chunk (Groq LLaMA 3.3)
       ↓
 Final Structured Summary
+```
 
 _______________________________________________
 
@@ -58,14 +59,15 @@ streamlit run app.py
 _______________________________________________
 
 ## 🛠️ Tech Stack
-Technology ---> Purpose 
+| Technology | Purpose |
+|---|---|
+| Streamlit | Web UI |
+| Groq (LLaMA 3.3 70B) | Language detection & summarization |
+| LangChain | Text chunking pipeline |
+| YouTubeTranscriptApi | Transcript extraction |
+| yt-dlp | Video info & thumbnail |
 
-Streamlit --->  Web UI 
-Groq (LLaMA 3.3 70B) ---> Language detection & summarization 
-LangChain ---> Text chunking pipeline 
-YouTubeTranscriptApi ---> Transcript extraction 
-yt-dlp ---> Video info & thumbnail
-
+---
 _______________________________________________
 
 ## 📄 requirements.txt
