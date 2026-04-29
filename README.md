@@ -4,7 +4,7 @@ An AI-powered agent that extracts transcripts from YouTube videos and generates 
 
 Built with **Python • LangChain • Groq (LLaMA 3.3 70B) • Streamlit**
 
-🔗 **Live Demo:** [Add your Streamlit link here]
+🔗 **Live Demo:** []
 
 _______________________________________________
 
