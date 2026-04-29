@@ -132,12 +132,12 @@ Refactored the transcript-fetching logic to be resilient and intelligent:
 > **Error:** `type object 'YouTubeTranscriptApi' has no attribute 'get_transcript'`
 
 🚩 The Problems ------------------->
-➡️ Library Update: Newer version removed the old `get_transcript()` class method.
-➡️ App Crashed: The entire transcript pipeline stopped working after updating.
+- ➡️ Library Update: Newer version removed the old `get_transcript()` class method.
+- ➡️ App Crashed: The entire transcript pipeline stopped working after updating.
 
 ✅ Engineered Solution ------------>
-➡️ Class Instantiation: Refactored the code to instantiate the YouTubeTranscriptApi class instead of calling static methods, preventing "AttributeError".
-➡️ Modern Attribute Mapping: Updated the transcript processing loop to use .text attribute mapping, ensuring compatibility with the latest object-oriented API responses.
+- ➡️ Class Instantiation: Refactored the code to instantiate the YouTubeTranscriptApi class instead of calling static methods, preventing "AttributeError".
+- ➡️ Modern Attribute Mapping: Updated the transcript processing loop to use .text attribute mapping, ensuring compatibility with the latest object-oriented API responses.
 
 __________________________________________________________
 
