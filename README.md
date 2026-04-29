@@ -97,13 +97,13 @@ The most frequent obstacle during development was this error:
 
 This error (`TranscriptNotFoundError`) occurred because the standard API call failed to find a matching caption track. The primary reasons were:
 
-🚩 The Problems ------------------->
+🚩 **The Problems** ------------------->
 
 - ➡️ Source Issue: The code only searched for manual captions, ignoring auto-generated ones.
 - ➡️ Language Barrier: It was hardcoded for English, failing on Bengali or regional videos.
 - ➡️ Restrictions: Some videos had captions disabled, causing the app to crash.
 
-✅ Engineered Solution ------------>
+✅ **Solution** ------------>
 
 Refactored the transcript-fetching logic to be resilient and intelligent:
 
@@ -118,12 +118,12 @@ Refactored the transcript-fetching logic to be resilient and intelligent:
 
 > **Error:** `429 RESOURCE_EXHAUSTED — Quota exceeded`
 
-🚩 The Problems ------------------->
+🚩 **The Problems** ------------------->
 - ➡️ Deprecated Model: `gemini-1.5-flash` was no longer available on the free tier.
 - ➡️ Strict Limits: Gemini free tier quota ran out quickly during testing.
 - ➡️ Unreliable: Quota resets were inconsistent making development frustrating.
 
-✅ Engineered Solution ------------>
+✅ **Solution** ------------>
 - ➡️ Switched to Groq API with LLaMA 3.3 70B — completely free with 14,400 requests/day.
 - ➡️ Faster inference — Groq's hardware acceleration is significantly faster than Gemini.
 - ➡️ More reliable — no unexpected quota cuts during development.
@@ -134,11 +134,11 @@ Refactored the transcript-fetching logic to be resilient and intelligent:
 
 > **Error:** `type object 'YouTubeTranscriptApi' has no attribute 'get_transcript'`
 
-🚩 The Problems ------------------->
+🚩 **The Problems** ------------------->
 - ➡️ Library Update: Newer version removed the old `get_transcript()` class method.
 - ➡️ App Crashed: The entire transcript pipeline stopped working after updating.
 
-✅ Engineered Solution ------------>
+✅ **Solution** ------------>
 - ➡️ Class Instantiation: Refactored the code to instantiate the YouTubeTranscriptApi class instead of calling static methods, preventing "AttributeError".
 - ➡️ Modern Attribute Mapping: Updated the transcript processing loop to use .text attribute mapping, ensuring compatibility with the latest object-oriented API responses.
 
