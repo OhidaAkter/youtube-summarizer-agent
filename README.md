@@ -143,6 +143,11 @@ Refactored the transcript-fetching logic to be resilient and intelligent:
 - ➡️ Modern Attribute Mapping: Updated the transcript processing loop to use .text attribute mapping, ensuring compatibility with the latest object-oriented API responses.
 
 __________________________________________________________
+### Project Screenshots
+![Home Page](./Screenshot_1.png)
+![Design Summary](./Web Page Design.jpg)
+
+__________________________________________________________
 
 ## 👤 Author
 **OA** 
